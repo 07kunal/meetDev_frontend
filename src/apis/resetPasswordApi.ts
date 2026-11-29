@@ -2,7 +2,7 @@ import axios from "axios";
 import type {
   ResetPassword,
   resetPasswordResponse,
-} from "@/utils/type/user";
+} from "@/type/user";
 
 const resetPasswordApi = async (
   resetPasswordData: ResetPassword,
@@ -23,7 +23,7 @@ const resetPasswordApi = async (
     );
     return response?.data;
   } catch (error) {
-      console.log('exception in reset Password',error);
+      console.log('Exception in reset Password',error);
     throw error;
   }
 };

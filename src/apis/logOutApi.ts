@@ -1,4 +1,4 @@
-import type { logOutResponse } from "@/utils/type/user";
+import type { logOutResponse } from "@/type/user";
 import axios from "axios";
 
 export const handleLogout = async (): Promise<logOutResponse> => {
@@ -19,7 +19,7 @@ export const handleLogout = async (): Promise<logOutResponse> => {
     }
     throw new Error("something went wrong");
   } catch (error) {
-      console.log('exception in log_Out',error);
+      console.log('Exception in log_Out',error);
     throw error;
   }
 };

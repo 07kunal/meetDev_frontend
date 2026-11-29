@@ -1,6 +1,6 @@
 import axios from "axios";
-import type { reviewUserConnectionRequestType } from "@/utils/type/userConnection";
-import type { connectionRequestProps } from "@/utils/type/commonType";
+import type { reviewUserConnectionRequestType } from "@/type/userConnection";
+import type { connectionRequestProps } from "@/type/commonType";
 
 export const sendRejectedConnectedUserApi = async ({
   status,
@@ -20,7 +20,7 @@ export const sendRejectedConnectedUserApi = async ({
     );
     return response?.data;
   } catch (error) {
-      console.log('exception in SendingConnected',error);
+      console.log('Exception in SendingConnected',error);
     throw error;
   }
 };

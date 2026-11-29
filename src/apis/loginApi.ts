@@ -1,4 +1,4 @@
-import type { LoginBody, UserProfile } from "@/utils/type/user";
+import type { LoginBody, UserProfile } from "@/type/user";
 import axios from "axios";
 
 // API function
@@ -14,7 +14,7 @@ const loginApi = async (credentials: LoginBody): Promise<UserProfile> => {
 
     return response.data;
   } catch (error) {
-    console.log('exception in login_API',error);
+    console.log('Exception in login_API',error);
     throw error;
   }
 };

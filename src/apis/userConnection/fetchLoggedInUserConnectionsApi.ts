@@ -1,6 +1,6 @@
 import axios from "axios";
-import type { params } from "@/utils/type/commonType";
-import type { loggedInUserConnectionDataType } from "@/utils/type/userConnection";
+import type { params } from "@/type/commonType";
+import type { loggedInUserConnectionDataType } from "@/type/userConnection";
 export const fetchLoggedInUserConnectionApi = async (
   paramsArgument: params,
 ): Promise<loggedInUserConnectionDataType> => {
@@ -18,7 +18,7 @@ export const fetchLoggedInUserConnectionApi = async (
     });
     return response?.data;
   } catch (error) {
-      console.log('exception in fetchLoggedInUserConnections',error);
+      console.log('Exception in fetchLoggedInUserConnections',error);
     throw error;
   }
 };

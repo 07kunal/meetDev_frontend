@@ -1,4 +1,4 @@
-import type { UserProfile } from "@/utils/type/user";
+import type { UserProfile } from "@/type/user";
 import axios from "axios";
 
 const fetchLoggedInUserProfileApi = async (): Promise<UserProfile> => {
@@ -12,7 +12,7 @@ const fetchLoggedInUserProfileApi = async (): Promise<UserProfile> => {
     });
     return response?.data;
   } catch (error) {
-  console.log('exception in fetch user profile',error);
+  console.log('Exception in fetch user profile',error);
     throw error;
   }
 };

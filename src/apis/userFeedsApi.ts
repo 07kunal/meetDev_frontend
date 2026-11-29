@@ -1,6 +1,6 @@
-import type { userFeedData } from "@/utils/type/usersFeeds";
+import type { userFeedData } from "@/type/usersFeeds";
 import axios from "axios";
-import type { params } from "@/utils/type/commonType";
+import type { params } from "@/type/commonType";
 export const userFeedsApi = async (
   paramsArgument: params,
 ): Promise<userFeedData> => {
@@ -19,7 +19,7 @@ export const userFeedsApi = async (
     console.log('Checking the feeds',response);
     return response?.data;
   } catch (error) {
-      console.log('exception in userFeeds',error);
+      console.log('Exception in userFeeds',error);
     throw error;
   }
 };

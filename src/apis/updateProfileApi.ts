@@ -1,5 +1,5 @@
 import axios from "axios";
-import type { UserProfile, userEditProfile } from "@/utils/type/user";
+import type { UserProfile, userEditProfile } from "@/type/user";
 
 const updateProfileApi = async (
   EditData: userEditProfile ,
@@ -15,7 +15,7 @@ const updateProfileApi = async (
 
     return response.data;
   } catch (error) {
-      console.log('exception in UpdatePassword',error);
+      console.log('Exception in UpdatePassword',error);
     throw error;
   }
 };

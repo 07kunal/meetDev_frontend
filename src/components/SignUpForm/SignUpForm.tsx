@@ -1,6 +1,6 @@
 import { useForm } from "react-hook-form";
 import type { SubmitHandler } from "react-hook-form";
-import type { UserSignUp } from "../../utils/type/user";
+import type { UserSignUp } from "../../type/user";
 import { useMemo } from "react";
 import validationRegex from "@/utils/validationRegex/validationRegex";
 import { ArrowPathIcon } from "@heroicons/react/24/outline";
@@ -81,7 +81,7 @@ const SignUpForm = ({
         {/* Form Header */}
         <div className="space-y-2 text-center">
           <h2 className="text-3xl font-bold text-base-content">Create Account</h2>
-          <p className="text-sm text-base-content/60">Join us and start connecting</p>
+          <p className="text-sm text-base-content/60">Join us and start exploring with new people</p>
         </div>
 
         {/* Error Message Alert */}
